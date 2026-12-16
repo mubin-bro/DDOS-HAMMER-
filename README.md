@@ -1,4 +1,4 @@
-<div align="center">
+gitv align="center">
 
 # 🚀 Web Hammer v9.0
 
@@ -68,6 +68,6 @@ that scales threads based on the target's real-time error rate.
 ## 📦 Installation
 
 ```bash
-git clone https://github.com/MubinBro/web-hammer.git
-cd web-hammer
+git clone https://github.com/mubin-bro/DDOS-HAMMER-.git
+cd DDOS-HAMMER-
 python3 --version   # must be 3.10+
